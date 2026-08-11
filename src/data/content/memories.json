@@ -1,0 +1,213 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "eyebrow": "Chapter One",
+      "title": "Năm đầu tiên",
+      "description": "Từ cuộc gặp ở ShanCha đến ngày chúng mình tròn một năm bên nhau."
+    },
+    {
+      "id": 2,
+      "eyebrow": "Chapter Two",
+      "title": "Năm thứ hai",
+      "description": "Những chuyến đi, ngày lễ và buổi hẹn nhỏ tiếp tục viết nên câu chuyện của hai đứa."
+    }
+  ],
+  "memories": [
+    {
+      "id": "memory-01",
+      "chapter": 1,
+      "date": "Giữa năm 2024",
+      "title": "Lần đầu gặp nhau",
+      "shortDescription": "Lần đầu anh nhớ mình gặp em có lẽ là ở quán ShanCha. Lúc ấy, em ngồi học chăm chú lắm. Sau này, gần như lần nào gặp em, anh cũng thấy em lôi sách vở ra học. Có lẽ hình ảnh một cô Cá chăm chỉ như vậy là một trong những điều đầu tiên khiến anh nhớ về em.",
+      "location": "ShanCha",
+      "coverImage": "media-01",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-02",
+      "chapter": 1,
+      "date": "Tháng 07/2024",
+      "title": "Chuyến Đà Lạt đầu tiên",
+      "shortDescription": "Chuyến Đà Lạt đầu tiên là một quyết định ngẫu hứng do anh khởi xướng. Vậy mà em nhất định đòi đi theo cho bằng được. Anh không ngờ chuyến đi hôm ấy lại vui đến thế: trời mưa sương, đường thì lạnh, hai đứa còn gặp một sự cố bất ngờ giữa đường. Dù trở về mệt rã rời, đó lại là lần đầu tiên anh có một kỷ niệm thật rõ ràng với em.",
+      "location": "Đà Lạt",
+      "coverImage": "media-02",
+      "images": ["media-03", "media-04"],
+      "featured": true,
+      "questionId": "question-01",
+      "tone": "default"
+    },
+    {
+      "id": "memory-03",
+      "chapter": 1,
+      "date": "15/01/2025",
+      "title": "Sinh nhật đầu tiên của anh có em",
+      "shortDescription": "Sinh nhật năm ấy là lần đầu tiên anh được em tổ chức ở một nhà hàng gần biển. Có những món ăn ngon, những món quà đúng điều anh thích và quan trọng nhất là có em ở bên. Anh đã thật sự rất vui và vẫn muốn nói lại một lần nữa: cảm ơn em, Cá.",
+      "location": "Vũng Tàu",
+      "coverImage": "media-05",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-04",
+      "chapter": 1,
+      "date": "Tháng 02/2025",
+      "title": "Bộ ảnh Tết đầu tiên",
+      "shortDescription": "Chúng mình đã cùng nhau dậy sớm để thực hiện bộ ảnh Tết đầu tiên. Mệt thì cũng có mệt, nhưng đổi lại là những khung hình rất đẹp và một kỷ niệm thật vui. Bộ ảnh còn được nhiều người yêu thích trên TikTok, trở thành một bất ngờ nhỏ mà cả hai đều không ngờ tới.",
+      "location": null,
+      "coverImage": "media-06",
+      "images": ["media-07"],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-05",
+      "chapter": 1,
+      "date": "Tháng 03/2025",
+      "title": "Một lần mình chưa hiểu nhau",
+      "shortDescription": "Có một lần chúng mình chưa kịp lắng nghe nhau. Anh đã chọn im lặng và rời đi, rồi nhận ra điều đó chỉ khiến người anh thương buồn hơn. Anh vẫn cảm thấy có lỗi, nhưng cũng biết rằng khoảnh khắc ấy đã dạy anh phải biết ở lại, lắng nghe và cùng em giải quyết mọi chuyện.",
+      "location": null,
+      "coverImage": "media-08",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "difficult"
+    },
+    {
+      "id": "memory-06",
+      "chapter": 1,
+      "date": "Tháng 04/2025",
+      "title": "Chuyến Đà Lạt đầy ngẫu hứng",
+      "shortDescription": "Tháng Tư năm ấy, khi cả hai đều có nhiều áp lực và mọi thứ cũng chẳng mấy thuận lợi, chúng mình lại quyết định đi Đà Lạt. Chuyến đi có chút bất ổn, em lúc ấy cũng không được khỏe, nhưng hai đứa vẫn cùng nhau lên đường. Cuối cùng, chính chuyến đi chẳng được chuẩn bị kỹ ấy lại để lại một kỷ niệm rất riêng.",
+      "location": "Đà Lạt",
+      "coverImage": "media-09",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-07",
+      "chapter": 1,
+      "date": "29/05/2025",
+      "title": "Món quà bất ngờ",
+      "shortDescription": "Anh đã thật sự rất vui khi nhận được món quà bất ngờ từ em. Không chỉ có món quà, em còn dành thời gian làm một chiếc clip thật dễ thương. Chính sự chuẩn bị ấy khiến anh cảm nhận được rằng mình luôn được em quan tâm theo một cách rất đặc biệt.",
+      "location": null,
+      "coverImage": "media-10",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-08",
+      "chapter": 1,
+      "date": "19/06–18/08/2025",
+      "title": "Từ mười tháng đến tròn một năm",
+      "shortDescription": "Khoảng thời gian từ kỷ niệm mười tháng đến tròn một năm có thật nhiều niềm vui nhỏ. Có buổi sáng hai đứa dậy sớm đi chơi dưới trời nắng, có món quà anh rất tâm đắc dành cho em, rồi bữa tối kỷ niệm một năm dù mình đã lỡ mất chiếc bàn đẹp. Đồ ăn vẫn ngon — chắc là nhờ chút muối anh thêm — và những điều không hoàn hảo ấy lại khiến ngày hôm đó đáng nhớ hơn.",
+      "location": "Quận 1, TP.HCM",
+      "coverImage": "media-11",
+      "images": ["media-12", "media-13"],
+      "featured": true,
+      "questionId": "question-02",
+      "tone": "default"
+    },
+    {
+      "id": "memory-09",
+      "chapter": 2,
+      "date": "20/08/2025",
+      "title": "Đà Lạt sau ngày kỷ niệm một năm",
+      "shortDescription": "Trong chuyến Đà Lạt này, chúng mình đã đi được nhiều nơi và có thêm nhiều bộ ảnh hơn chuyến đầu tiên. Nhưng điều khiến anh vui nhất vẫn là được tiếp tục khám phá thành phố ấy cùng em, ngay sau khi hai đứa vừa đi qua cột mốc một năm bên nhau.",
+      "location": "Đà Lạt",
+      "coverImage": "media-14",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-10",
+      "chapter": 2,
+      "date": "27/08/2025",
+      "title": "Sinh nhật đầu tiên của em có anh",
+      "shortDescription": "Sinh nhật đầu tiên của em có anh vẫn chưa phải một ngày thật trọn vẹn. Khi ấy, mọi thứ giữa hai đứa còn đôi chút lận đận và anh cũng chưa kịp chuẩn bị một món quà tử tế cho em. Anh vẫn nhớ điều đó, bởi anh biết em xứng đáng nhận được nhiều sự quan tâm hơn từ anh trong ngày đặc biệt của mình.",
+      "location": null,
+      "coverImage": "media-15",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-11",
+      "chapter": 2,
+      "date": "Cuối tháng 08/2025",
+      "title": "Chuyến Đà Lạt trong những ngày mưa",
+      "shortDescription": "Một chuyến Đà Lạt khác lại đến trong những ngày trời thật lạnh và nhiều mưa. Thời tiết không mấy chiều lòng hai đứa, nhưng chúng mình vẫn cùng nhau đi qua nhiều nơi và có thêm thật nhiều kỷ niệm. Có lẽ Đà Lạt đáng nhớ không chỉ vì cảnh đẹp, mà còn vì lần nào đến đây anh cũng có em bên cạnh.",
+      "location": "Đà Lạt",
+      "coverImage": "media-16",
+      "images": ["media-17"],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-12",
+      "chapter": 2,
+      "date": "Cuối năm 2025",
+      "title": "Noel và bộ ảnh Tết thứ hai",
+      "shortDescription": "Cuối năm ấy, căn nhà nhỏ có thêm một cây thông xinh xắn do chính tay em trang trí. Bên dưới còn có một món quà được đặt thật kín mà người nhận mãi vẫn chưa nhìn thấy. Rồi hai đứa lại cùng nhau dậy sớm chụp bộ ảnh Tết thứ hai. Vẫn hơi mệt như lần đầu, nhưng đổi lại chúng mình có thêm một bộ ảnh thật đẹp.",
+      "location": null,
+      "coverImage": "media-18",
+      "images": ["media-19", "media-20"],
+      "featured": true,
+      "questionId": "question-03",
+      "tone": "default"
+    },
+    {
+      "id": "memory-13",
+      "chapter": 2,
+      "date": "15/01/2026",
+      "title": "Sinh nhật thứ hai cùng em",
+      "shortDescription": "Sinh nhật thứ hai có em bên cạnh, anh được ăn ở một quán sushi thật ngon và nhận một món quà khiến anh vừa bất ngờ vừa rất thích. Một ngày không cần quá cầu kỳ, chỉ cần có món ăn ngon, một món quà đúng ý và người anh thương ngồi bên cạnh là đã đủ đặc biệt rồi.",
+      "location": null,
+      "coverImage": "media-21",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-14",
+      "chapter": 2,
+      "date": "Tháng 02–03/2026",
+      "title": "Những buổi hẹn nhỏ",
+      "shortDescription": "Có những buổi hẹn không cần đi quá xa nhưng vẫn khiến anh nhớ mãi. Như lần hai đứa cùng nhau đi làm bánh, hay buổi kỷ niệm tháng Ba ở một quán hidden nhỏ xinh. Những khoảnh khắc giản dị như vậy luôn nhắc anh rằng niềm vui của chúng mình đôi khi chỉ là được cùng nhau thử thêm một điều mới.",
+      "location": null,
+      "coverImage": "media-22",
+      "images": ["media-23"],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-15",
+      "chapter": 2,
+      "date": "Tháng 04–06/2026",
+      "title": "Những hành trình trong năm thứ hai",
+      "shortDescription": "Những tháng tiếp theo lại có thêm nhiều chuyến đi và trải nghiệm mới. Đó là Đà Lạt lần thứ ba với thật nhiều mưa nhưng vẫn vui, chuyến xe buýt vào Bến Thành khiến em hơi say xe, một buổi kỷ niệm với món Hàn thật ngon, rồi chuyến Phan Thiết để hai đứa cùng nhau khám phá thêm nhiều món ăn. Mỗi hành trình một câu chuyện, nhưng điều anh thích nhất vẫn là người đồng hành luôn là em.",
+      "location": null,
+      "coverImage": "media-24",
+      "images": ["media-25"],
+      "featured": true,
+      "questionId": "question-04",
+      "tone": "default"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "demo": true,
+  "title": "Cá & Hói | Our Love Story",
+  "englishTitle": "Our Love Story",
+  "subtitle": "Hai năm, một hành trình của riêng chúng mình",
+  "audioRecommendation": "Bật âm thanh để câu chuyện của chúng mình thêm trọn vẹn.",
+  "relationshipStartDate": "2024-08-19",
+  "couple": [
+    { "id": "person-a", "displayName": "Cá" },
+    { "id": "person-b", "displayName": "Hói" }
+  ],
+  "signatureNickname": "Hói",
+  "routes": {
+    "opening": {
+      "eyebrow": "Our Love Story",
+      "title": "Cá & Hói",
+      "description": "Hai năm, một hành trình của riêng chúng mình.",
+      "actionLabel": "Open our story"
+    },
+    "story": {
+      "eyebrow": "Chương một và chương hai",
+      "title": "Dòng thời gian hai năm",
+      "description": "Mười hai kỷ niệm minh họa sẽ được trình bày trên dòng thời gian dọc.",
+      "actionLabel": "Continue to our gallery"
+    },
+    "gallery": {
+      "eyebrow": "Những khung hình",
+      "title": "Gallery",
+      "description": "Hai mươi lăm bản ghi ảnh minh họa sẽ kiểm tra masonry và lightbox.",
+      "actionLabel": "One last thing for you"
+    },
+    "finale": {
+      "eyebrow": "Điều cuối cùng",
+      "title": "Một lá thư nhỏ",
+      "description": "Lá thư và trạng thái video chưa sẵn sàng sẽ được xây dựng ở giai đoạn finale.",
+      "actionLabel": "Xem lại từ đầu"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Songs that remind me of us",
+  "description": "Bốn bài hát gợi anh nhớ về câu chuyện của chúng mình.",
+  "backgroundTrack": {
+    "src": "/media/audio/background-music.mp3",
+    "title": "",
+    "artist": ""
+  },
+  "tracks": [
+    {
+      "id": "track-01",
+      "title": "Hoa Sữa Rơi",
+      "artist": "JustaTee",
+      "href": null
+    },
+    {
+      "id": "track-02",
+      "title": "Còn Ai Ngoài Anh Với Em",
+      "artist": "Bray",
+      "href": null
+    },
+    {
+      "id": "track-03",
+      "title": "In Love",
+      "artist": "LowG ft. JustaTee",
+      "href": null
+    },
+    {
+      "id": "track-04",
+      "title": "Không Yêu Em Thì Yêu Ai?",
+      "artist": "Vũ ft. JustaTee",
+      "href": null
+    }
+  ]
+}

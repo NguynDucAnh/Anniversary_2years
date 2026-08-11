@@ -1,0 +1,29 @@
+{
+  "openingSentence": "Nếu được chọn lại, anh vẫn muốn bắt đầu câu chuyện này cùng em.",
+  "paragraphs": [
+    "Từ lần đầu anh thấy em ngồi chăm chú với sách vở ở ShanCha, đến chuyến đi chơi ngẫu hứng mà anh chẳng ngờ lại vui đến vậy, chúng mình đã bắt đầu có những kỷ niệm thật tự nhiên. Khi ấy, anh đâu biết rằng bé Cá lúc nào cũng mang sách vở ra học sẽ trở thành người đồng hành trong thật nhiều câu chuyện sau này.",
+    "Hai năm của chúng mình không phải lúc nào cũng hoàn hảo. Có những ngày cả hai đều mệt, những món quà dành tặng cho nhau, những chuyến đi mà hai đứa chỉ cần xách xe lên và đi, cùng những lần chúng mình chưa hiểu nhau. Nhưng chính những điều không hoàn hảo ấy lại khiến câu chuyện này trở thành câu chuyện rất riêng của hai đứa.",
+    "Anh biết có lúc mình chưa đủ tinh tế, chưa chuẩn bị được điều em xứng đáng nhận hoặc chưa biết cách ở lại khi cả hai không hiểu nhau. Cảm ơn em vì đã cho anh cơ hội học cách lắng nghe, quan tâm và trưởng thành hơn trong tình yêu này.",
+    "Anh mong rằng sau những chuyến đi chơi, những buổi sinh nhật, những bộ ảnh Tết và những buổi hẹn nhỏ, chúng mình vẫn sẽ tiếp tục có thêm thật nhiều điều để nhớ. Không cần nơi nào quá xa hay một ngày thật hoàn hảo — chỉ cần người đồng hành vẫn là em."
+  ],
+  "signature": "Hói",
+  "finalSentence": "Cảm ơn em vì đã cùng anh biến những ngày bình thường thành câu chuyện của chúng mình.",
+  "replayLabel": "Xem lại từ đầu",
+  "video": {
+    "title": "Video tổng kết",
+    "showTitle": false,
+    "src": "/media/video/final-video.mp4",
+    "poster": {
+      "id": "video-poster",
+      "src": "/media/posters/final-video-poster.webp",
+      "alt": "Khung hình tổng hợp những kỷ niệm của Cá và Hói.",
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": "16 / 9",
+      "date": null,
+      "location": null,
+      "blurDataURL": null
+    },
+    "fallbackMessage": "Video của chúng mình chưa thể phát lúc này, nhưng những kỷ niệm vẫn luôn ở đây."
+  }
+}

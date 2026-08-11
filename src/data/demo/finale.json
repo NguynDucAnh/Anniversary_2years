@@ -1,0 +1,26 @@
+{
+  "openingSentence": "Có vài điều vẫn đang chờ được viết...",
+  "paragraphs": [
+    "Nội dung lá thư sẽ được bổ sung sau khi dữ liệu thật được duyệt.",
+    "Phần minh họa này chỉ kiểm tra nhịp đọc và bố cục, không phải câu chuyện thật."
+  ],
+  "signature": "Biệt danh đang cập nhật",
+  "finalSentence": "Phần còn lại sẽ được viết bằng những kỷ niệm thật.",
+  "replayLabel": "Xem lại từ đầu",
+  "video": {
+    "title": "Video tổng kết đang cập nhật",
+    "src": null,
+    "poster": {
+      "id": "video-poster",
+      "src": "/media/placeholders/placeholder-video-poster.svg",
+      "alt": "Poster video minh họa tạm thời",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": "16 / 9",
+      "date": null,
+      "location": null,
+      "blurDataURL": null
+    },
+    "fallbackMessage": "Video chưa sẵn sàng. Nội dung sẽ được cập nhật sau."
+  }
+}

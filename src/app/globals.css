@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --color-background: var(--color-background-page);
+  --color-foreground: var(--color-text-primary);
+  --color-surface: var(--color-surface-primary);
+  --color-primary: var(--color-primary-pink);
+  --color-accent: var(--color-accent-pink);
+  --color-lavender: var(--color-accent-lavender);
+  --color-sky: var(--color-accent-sky);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--color-background-page);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 12% 12%, rgb(246 201 216 / 30%), transparent 30rem),
+    radial-gradient(circle at 88% 20%, rgb(216 236 250 / 45%), transparent 28rem),
+    var(--color-background-page);
+  color: var(--color-text-primary);
+  font-family: var(--font-body), sans-serif;
+}
+
+::selection {
+  background: var(--color-primary-pink);
+  color: var(--color-text-primary);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 4px;
+}
+
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-old(.page-exit) {
+  animation:
+    180ms var(--motion-ease-standard) both route-fade-out,
+    320ms var(--motion-ease-standard) both route-drift-out;
+}
+
+::view-transition-new(.page-enter) {
+  animation:
+    260ms var(--motion-ease-emphasized) 100ms both route-fade-in,
+    420ms var(--motion-ease-emphasized) both route-drift-in;
+}
+
+@keyframes route-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes route-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes route-drift-out {
+  to {
+    filter: blur(2px);
+    translate: 0 -0.75rem;
+  }
+}
+
+@keyframes route-drift-in {
+  from {
+    filter: blur(3px);
+    translate: 0 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-delay: 0s !important;
+    animation-duration: 0s !important;
+  }
+}

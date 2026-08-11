@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">Placeholder video poster</title>
+  <desc id="description">Poster video trừu tượng màu pastel, không chứa ảnh cá nhân.</desc>
+  <defs>
+    <linearGradient id="poster" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#40343F"/>
+      <stop offset=".55" stop-color="#806D79"/>
+      <stop offset="1" stop-color="#DCCAF3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#poster)"/>
+  <circle cx="800" cy="410" r="120" fill="#fff" opacity=".18"/>
+  <path d="m770 350 0 120 100-60Z" fill="#fff" opacity=".88"/>
+  <g fill="#fff" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="800" y="620" font-size="48" font-weight="700">VIDEO ĐANG CẬP NHẬT</text>
+    <text x="800" y="680" font-size="27" opacity=".72">16:9 · trạng thái minh họa</text>
+  </g>
+</svg>

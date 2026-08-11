@@ -1,0 +1,92 @@
+{
+  "questions": [
+    {
+      "id": "question-01",
+      "memoryId": "memory-02",
+      "prompt": "Nếu được quay lại chuyến Đà Lạt đầu tiên, điều gì làm em nhớ nhất?",
+      "choices": [
+        {
+          "id": "choice-a",
+          "label": "Trời mưa sương và cái lạnh",
+          "response": "Anh cũng nhớ cái lạnh hôm ấy, nhưng có em đi cùng nên chuyến đi vẫn thật vui."
+        },
+        {
+          "id": "choice-b",
+          "label": "Sự cố bất ngờ giữa đường",
+          "response": "Một tình huống chẳng ai mong đợi, vậy mà sau này nhắc lại vẫn thấy buồn cười."
+        },
+        {
+          "id": "choice-c",
+          "label": "Vì đó là chuyến đi đầu tiên cùng nhau",
+          "response": "Với anh, đây cũng là điều đặc biệt nhất — lần đầu chúng mình có một chuyến đi thật sự đáng nhớ."
+        }
+      ]
+    },
+    {
+      "id": "question-02",
+      "memoryId": "memory-08",
+      "prompt": "Trong ngày kỷ niệm một năm, chi tiết nào buồn cười nhất?",
+      "choices": [
+        {
+          "id": "choice-a",
+          "label": "Mình bị mất chiếc bàn đẹp",
+          "response": "Bàn đẹp thì không còn, nhưng người ngồi đối diện vẫn là người anh muốn gặp nhất."
+        },
+        {
+          "id": "choice-b",
+          "label": "Anh tự thêm muối vào đồ ăn",
+          "response": "Một chút muối của anh đã biến bữa ăn thành phiên bản đặc biệt chỉ hai đứa mới hiểu."
+        },
+        {
+          "id": "choice-c",
+          "label": "Cả hai đều mệt nhưng vẫn vui",
+          "response": "Có lẽ vì được ở cạnh nhau nên dù mệt, ngày hôm ấy vẫn rất đáng nhớ."
+        }
+      ]
+    },
+    {
+      "id": "question-03",
+      "memoryId": "memory-12",
+      "prompt": "Em có nhớ món quà dưới cây thông đã trốn kỹ thế nào không?",
+      "choices": [
+        {
+          "id": "choice-a",
+          "label": "Em thấy ngay nhưng giả vờ không biết",
+          "response": "Nếu thật vậy thì Cá diễn cũng đạt lắm, làm anh tưởng món quà đã tàng hình thật rồi."
+        },
+        {
+          "id": "choice-b",
+          "label": "Em tìm mãi vẫn không thấy",
+          "response": "Một món quà nằm ngay dưới cây thông mà vẫn biết cách chơi trốn tìm với chủ nhân của nó."
+        },
+        {
+          "id": "choice-c",
+          "label": "Phải chờ anh nhắc mới phát hiện",
+          "response": "May mà anh còn nhớ để nhắc, không thì món quà có khi phải chờ đến Tết mới được mở."
+        }
+      ]
+    },
+    {
+      "id": "question-04",
+      "memoryId": "memory-15",
+      "prompt": "Chuyến đi tiếp theo của chúng mình nên là ở đâu?",
+      "choices": [
+        {
+          "id": "choice-a",
+          "label": "Đà Lạt thêm một lần nữa",
+          "response": "Lại mưa, lại lạnh, nhưng chắc chắn vẫn vui vì hai đứa đã quá quen với Đà Lạt rồi."
+        },
+        {
+          "id": "choice-b",
+          "label": "Một nơi nào đó có biển",
+          "response": "Chỉ cần có biển, đồ ăn ngon và em bên cạnh thì anh đồng ý lên đường."
+        },
+        {
+          "id": "choice-c",
+          "label": "Đi đâu cũng được, miễn là cùng nhau",
+          "response": "Đây cũng là lựa chọn của anh. Địa điểm có thể thay đổi, nhưng người đồng hành thì không."
+        }
+      ]
+    }
+  ]
+}

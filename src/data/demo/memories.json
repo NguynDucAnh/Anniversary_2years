@@ -1,0 +1,174 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "eyebrow": "Chapter One",
+      "title": "Năm đầu tiên",
+      "description": "Các cột mốc minh họa của chương đầu tiên."
+    },
+    {
+      "id": 2,
+      "eyebrow": "Chapter Two",
+      "title": "Năm thứ hai",
+      "description": "Các cột mốc minh họa của chương tiếp theo."
+    }
+  ],
+  "memories": [
+    {
+      "id": "memory-01",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 01 · Ngày đầu biết nhau",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-01",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-02",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 02 · Buổi hẹn đầu tiên",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-02",
+      "images": ["media-03"],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-03",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 03 · Ngày chính thức bắt đầu",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-04",
+      "images": ["media-05"],
+      "featured": true,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-04",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 04 · Lần đầu đi chơi",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-06",
+      "images": ["media-07"],
+      "featured": false,
+      "questionId": "question-01",
+      "tone": "default"
+    },
+    {
+      "id": "memory-05",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 05 · Dịp đặc biệt đầu tiên",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-08",
+      "images": ["media-09"],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-06",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 06 · Chuyến đi đầu tiên",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": "Địa điểm đang cập nhật",
+      "coverImage": "media-10",
+      "images": ["media-11", "media-12"],
+      "featured": true,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-07",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 07 · Những ngày bình thường",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-13",
+      "images": ["media-14"],
+      "featured": false,
+      "questionId": "question-02",
+      "tone": "default"
+    },
+    {
+      "id": "memory-08",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 08 · Cùng nhau trưởng thành",
+      "shortDescription": "Nội dung khó khăn sẽ được bổ sung sau theo cách tiết chế và tích cực.",
+      "location": null,
+      "coverImage": "media-15",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "difficult"
+    },
+    {
+      "id": "memory-09",
+      "chapter": 1,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 09 · Một năm",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-16",
+      "images": ["media-17"],
+      "featured": true,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-10",
+      "chapter": 2,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 10 · Điểm nhấn năm thứ hai",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-18",
+      "images": ["media-19", "media-20"],
+      "featured": true,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
+      "id": "memory-11",
+      "chapter": 2,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 11 · Những khoảnh khắc quen thuộc",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-21",
+      "images": ["media-22"],
+      "featured": false,
+      "questionId": "question-03",
+      "tone": "default"
+    },
+    {
+      "id": "memory-12",
+      "chapter": 2,
+      "date": "Ngày đang cập nhật",
+      "title": "Kỷ niệm 12 · Hiện tại và hai năm",
+      "shortDescription": "Câu chuyện sẽ được bổ sung sau.",
+      "location": null,
+      "coverImage": "media-23",
+      "images": ["media-24", "media-25"],
+      "featured": true,
+      "questionId": null,
+      "tone": "default"
+    }
+  ]
+}

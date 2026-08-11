@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" role="img" aria-labelledby="title description">
+  <title id="title">Placeholder landscape</title>
+  <desc id="description">Khung ảnh ngang trừu tượng màu pastel dùng để kiểm tra bố cục.</desc>
+  <defs>
+    <linearGradient id="landscape" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#D8ECFA"/>
+      <stop offset=".58" stop-color="#FFF9F6"/>
+      <stop offset="1" stop-color="#FFE8B8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#landscape)"/>
+  <circle cx="1130" cy="260" r="120" fill="#FFE8B8" opacity=".8"/>
+  <path d="M0 780 340 470l270 250 230-200 350 290 310-250v440H0Z" fill="#DCCAF3" opacity=".54"/>
+  <path d="M0 850 390 620l260 180 310-220 540 290v130H0Z" fill="#F6C9D8" opacity=".56"/>
+  <g fill="#40343F" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="750" y="380" font-size="48" font-weight="700">LANDSCAPE</text>
+    <text x="750" y="440" font-size="28" opacity=".68">3:2 · ảnh đang cập nhật</text>
+  </g>
+</svg>

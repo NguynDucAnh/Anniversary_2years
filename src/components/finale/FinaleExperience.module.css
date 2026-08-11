@@ -1,0 +1,503 @@
+.page {
+  min-height: 100vh;
+  overflow: clip;
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  min-height: min(78svh, 52rem);
+  place-items: center;
+  align-content: center;
+  overflow: hidden;
+  padding: clamp(7rem, 13vw, 11rem) 1.5rem 6rem;
+  text-align: center;
+  isolation: isolate;
+}
+
+.hero::before,
+.hero::after {
+  position: absolute;
+  z-index: -1;
+  width: clamp(18rem, 40vw, 34rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  content: "";
+  filter: blur(8px);
+  opacity: 0.62;
+}
+
+.hero::before {
+  top: -9%;
+  left: -10%;
+  background: radial-gradient(circle, var(--color-primary-pink), transparent 70%);
+}
+
+.hero::after {
+  right: -10%;
+  bottom: -12%;
+  background: radial-gradient(circle, var(--color-accent-lavender), transparent 70%);
+}
+
+.heroGlow {
+  position: absolute;
+  z-index: -1;
+  width: min(50rem, 78vw);
+  aspect-ratio: 1.7;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(255 232 184 / 76%), transparent 68%);
+  filter: blur(20px);
+}
+
+.heroStarOne,
+.heroStarTwo {
+  position: absolute;
+  color: var(--color-accent-pink);
+  opacity: 0.72;
+  animation: float-mark 4.8s var(--motion-ease-standard) infinite alternate;
+}
+
+.heroStarOne {
+  top: 25%;
+  left: 16%;
+  font-size: 1.5rem;
+}
+
+.heroStarTwo {
+  right: 17%;
+  bottom: 25%;
+  color: #a991c6;
+  font-size: 1.15rem;
+  animation-delay: -1.8s;
+}
+
+.eyebrow,
+.videoEyebrow {
+  margin: 0 0 1rem;
+  color: var(--color-text-secondary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  max-width: 12ch;
+  margin: 0;
+  font-family: var(--font-display), serif;
+  font-size: clamp(3.4rem, 8vw, 7.4rem);
+  font-weight: 500;
+  line-height: 0.96;
+  text-wrap: balance;
+}
+
+.heroDescription {
+  max-width: 42rem;
+  margin: 2rem auto 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+  line-height: 1.8;
+}
+
+.scrollCue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 3rem;
+  border-bottom: 1px solid var(--color-border-strong);
+  padding: 0.65rem 0.25rem;
+  color: var(--color-text-primary);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.scrollCue span {
+  color: var(--color-focus-ring);
+}
+
+.letterSection {
+  position: relative;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: clamp(5rem, 10vw, 9rem) 1.5rem;
+  background:
+    radial-gradient(circle at 12% 80%, rgb(216 236 250 / 50%), transparent 25rem),
+    radial-gradient(circle at 88% 18%, rgb(246 201 216 / 45%), transparent 24rem);
+}
+
+.letterPaper {
+  position: relative;
+  width: min(100%, 52rem);
+  border: 1px solid rgb(255 255 255 / 88%);
+  border-radius: var(--radius-lg);
+  padding: clamp(2rem, 6vw, 5rem);
+  background:
+    linear-gradient(rgb(255 255 255 / 90%), rgb(255 255 255 / 90%)),
+    repeating-linear-gradient(
+      transparent 0,
+      transparent 2rem,
+      rgb(64 52 63 / 5%) 2.05rem
+    );
+  box-shadow: 0 2rem 6rem rgb(64 52 63 / 13%);
+  transform: rotate(-0.35deg);
+}
+
+.tape {
+  position: absolute;
+  top: -1rem;
+  left: 50%;
+  width: 8rem;
+  height: 2rem;
+  background: rgb(255 232 184 / 72%);
+  box-shadow: 0 0.35rem 1rem rgb(64 52 63 / 6%);
+  transform: translateX(-50%) rotate(1.5deg);
+}
+
+.letterTopline {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--color-border-soft);
+  padding-bottom: 1rem;
+  color: var(--color-text-secondary);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.letterContent {
+  max-width: 40rem;
+  margin: clamp(3rem, 7vw, 5rem) auto 0;
+}
+
+.letterLabel {
+  margin: 0 0 1.4rem;
+  color: var(--color-text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.openingSentence {
+  min-height: 2.6em;
+  margin: 0;
+  font-family: var(--font-display), serif;
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.16;
+  text-wrap: balance;
+}
+
+.typeCursor {
+  display: inline-block;
+  width: 0.08em;
+  height: 0.92em;
+  margin-left: 0.08em;
+  background: var(--color-accent-pink);
+  vertical-align: -0.05em;
+  animation: cursor-blink 0.72s steps(1, end) infinite;
+}
+
+.reducedMotionOpening {
+  display: none;
+}
+
+.letterBody {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.paragraph {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(1rem, 1.4vw, 1.08rem);
+  line-height: 1.9;
+}
+
+.paragraph[data-visible="false"] {
+  opacity: 0;
+  transform: translateY(0.7rem);
+}
+
+.paragraph[data-visible="true"] {
+  animation: paragraph-reveal var(--motion-duration-chapter) var(--motion-ease-emphasized) both;
+}
+
+.signature {
+  display: grid;
+  justify-items: end;
+  margin-top: 3rem;
+  color: var(--color-text-secondary);
+}
+
+.signature span {
+  font-size: 0.78rem;
+}
+
+.signature strong {
+  margin-top: 0.25rem;
+  color: var(--color-text-primary);
+  font-family: var(--font-handwritten), cursive;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 600;
+}
+
+.screenReaderOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.videoSection {
+  position: relative;
+  padding: clamp(6rem, 12vw, 10rem) 1.5rem;
+  background:
+    radial-gradient(circle at 50% 0, rgb(236 169 192 / 18%), transparent 36rem),
+    #241d23;
+  color: white;
+}
+
+.videoIntro {
+  width: min(100%, 58rem);
+  margin: 0 auto 3rem;
+  text-align: center;
+}
+
+.videoEyebrow {
+  color: rgb(255 255 255 / 58%);
+}
+
+.videoIntro h2 {
+  margin: 0;
+  font-family: var(--font-display), serif;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 500;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+.videoIntro > p:last-child {
+  max-width: 42rem;
+  margin: 1.5rem auto 0;
+  color: rgb(255 255 255 / 62%);
+  line-height: 1.8;
+}
+
+.videoShell {
+  width: min(100%, 74rem);
+  margin: 0 auto;
+  transition:
+    filter var(--motion-duration-chapter) var(--motion-ease-standard),
+    transform var(--motion-duration-chapter) var(--motion-ease-standard);
+}
+
+.videoShell[data-playing="true"] {
+  filter: drop-shadow(0 2rem 4rem rgb(0 0 0 / 46%));
+  transform: scale(1.006);
+}
+
+.video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0.45rem solid rgb(255 255 255 / 90%);
+  border-radius: var(--radius-lg);
+  background: black;
+  box-shadow: 0 2rem 6rem rgb(0 0 0 / 34%);
+  object-fit: contain;
+  object-position: center;
+}
+
+.videoFallback {
+  position: relative;
+  overflow: hidden;
+  border: 0.45rem solid rgb(255 255 255 / 88%);
+  border-radius: var(--radius-lg);
+  background: #141014;
+  box-shadow: 0 2rem 6rem rgb(0 0 0 / 34%);
+}
+
+.poster {
+  position: relative;
+  min-height: 18rem;
+  overflow: hidden;
+}
+
+.posterImage {
+  object-fit: cover;
+}
+
+.posterFallback {
+  color: var(--color-text-primary);
+}
+
+.posterShade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 35%, rgb(20 16 20 / 82%));
+}
+
+.fallbackCard {
+  position: absolute;
+  right: clamp(1rem, 4vw, 3rem);
+  bottom: clamp(1rem, 4vw, 3rem);
+  left: clamp(1rem, 4vw, 3rem);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: var(--radius-md);
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: rgb(36 29 35 / 78%);
+  backdrop-filter: blur(0.8rem);
+}
+
+.fallbackCard > span {
+  display: grid;
+  width: 3.2rem;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 32%);
+  border-radius: 50%;
+  color: var(--color-primary-pink);
+}
+
+.fallbackCard strong {
+  font-family: var(--font-display), serif;
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+}
+
+.fallbackCard p {
+  margin: 0.35rem 0 0;
+  color: rgb(255 255 255 / 62%);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.finalMoment {
+  display: grid;
+  min-height: 76svh;
+  place-items: center;
+  align-content: center;
+  padding: 7rem 1.5rem;
+  text-align: center;
+}
+
+.finalMark {
+  color: var(--color-accent-pink);
+  font-size: 1.4rem;
+}
+
+.finalMoment p {
+  max-width: 19ch;
+  margin: 1.2rem auto 2rem;
+  font-family: var(--font-display), serif;
+  font-size: clamp(2.3rem, 5vw, 4.7rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.replayButton {
+  gap: 0.75rem;
+}
+
+@keyframes cursor-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes paragraph-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(0.7rem);
+  }
+}
+
+@keyframes float-mark {
+  to {
+    transform: translateY(-0.5rem) rotate(8deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: 68svh;
+    padding-inline: 1rem;
+  }
+
+  .letterSection,
+  .videoSection {
+    padding-inline: 1rem;
+  }
+
+  .letterPaper {
+    padding: 2.25rem 1.35rem 2.5rem;
+    transform: none;
+  }
+
+  .letterTopline span:last-child {
+    display: none;
+  }
+
+  .openingSentence {
+    min-height: 3.6em;
+  }
+
+  .videoFallback,
+  .video {
+    border-width: 0.3rem;
+    border-radius: var(--radius-md);
+  }
+
+  .poster {
+    min-height: 20rem;
+    aspect-ratio: 4 / 5 !important;
+  }
+
+  .fallbackCard {
+    grid-template-columns: 1fr;
+  }
+
+  .fallbackCard > span {
+    width: 2.7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroStarOne,
+  .heroStarTwo,
+  .typeCursor,
+  .paragraph[data-visible="true"] {
+    animation: none;
+  }
+
+  .animatedOpening {
+    display: none;
+  }
+
+  .reducedMotionOpening {
+    display: inline;
+  }
+
+  .paragraph[data-visible="false"] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .videoShell {
+    transition: none;
+  }
+
+  .videoShell[data-playing="true"] {
+    transform: none;
+  }
+}

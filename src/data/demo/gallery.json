@@ -1,0 +1,281 @@
+{
+  "title": "Những khung hình đang chờ được lấp đầy",
+  "description": "Bộ dữ liệu minh họa gồm 25 bản ghi, dùng chung với dòng thời gian.",
+  "items": [
+    {
+      "id": "media-01",
+      "src": "/media/placeholders/placeholder-hero.svg",
+      "alt": "Ảnh minh họa tạm thời cho kỷ niệm 01",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": "16 / 9",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-02",
+      "src": "/media/placeholders/placeholder-portrait-01.svg",
+      "alt": "Ảnh chân dung minh họa tạm thời 02",
+      "width": 1200,
+      "height": 1500,
+      "aspectRatio": "4 / 5",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-03",
+      "src": "/media/placeholders/placeholder-landscape-01.svg",
+      "alt": "Ảnh phong cảnh minh họa tạm thời 03",
+      "width": 1500,
+      "height": 1000,
+      "aspectRatio": "3 / 2",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-04",
+      "src": "/media/placeholders/placeholder-square-01.svg",
+      "alt": "Ảnh vuông minh họa tạm thời 04",
+      "width": 1200,
+      "height": 1200,
+      "aspectRatio": "1 / 1",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-05",
+      "src": "/media/placeholders/placeholder-portrait-01.svg",
+      "alt": "Ảnh chân dung minh họa tạm thời 05",
+      "width": 1200,
+      "height": 1500,
+      "aspectRatio": "4 / 5",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-06",
+      "src": "/media/placeholders/placeholder-landscape-01.svg",
+      "alt": "Ảnh phong cảnh minh họa tạm thời 06",
+      "width": 1500,
+      "height": 1000,
+      "aspectRatio": "3 / 2",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-07",
+      "src": "/media/placeholders/placeholder-square-01.svg",
+      "alt": "Ảnh vuông minh họa tạm thời 07",
+      "width": 1200,
+      "height": 1200,
+      "aspectRatio": "1 / 1",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-08",
+      "src": "/media/placeholders/placeholder-portrait-01.svg",
+      "alt": "Ảnh chân dung minh họa tạm thời 08",
+      "width": 1200,
+      "height": 1500,
+      "aspectRatio": "4 / 5",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-09",
+      "src": "/media/placeholders/placeholder-landscape-01.svg",
+      "alt": "Ảnh phong cảnh minh họa tạm thời 09",
+      "width": 1500,
+      "height": 1000,
+      "aspectRatio": "3 / 2",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-10",
+      "src": "/media/placeholders/placeholder-hero.svg",
+      "alt": "Ảnh bìa chuyến đi minh họa tạm thời 10",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": "16 / 9",
+      "date": "Ngày đang cập nhật",
+      "location": "Địa điểm đang cập nhật",
+      "blurDataURL": null
+    },
+    {
+      "id": "media-11",
+      "src": "/media/placeholders/placeholder-portrait-01.svg",
+      "alt": "Ảnh chuyến đi minh họa tạm thời 11",
+      "width": 1200,
+      "height": 1500,
+      "aspectRatio": "4 / 5",
+      "date": "Ngày đang cập nhật",
+      "location": "Địa điểm đang cập nhật",
+      "blurDataURL": null
+    },
+    {
+      "id": "media-12",
+      "src": "/media/placeholders/placeholder-landscape-01.svg",
+      "alt": "Ảnh chuyến đi minh họa tạm thời 12",
+      "width": 1500,
+      "height": 1000,
+      "aspectRatio": "3 / 2",
+      "date": "Ngày đang cập nhật",
+      "location": "Địa điểm đang cập nhật",
+      "blurDataURL": null
+    },
+    {
+      "id": "media-13",
+      "src": "/media/placeholders/placeholder-square-01.svg",
+      "alt": "Ảnh đời thường minh họa tạm thời 13",
+      "width": 1200,
+      "height": 1200,
+      "aspectRatio": "1 / 1",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-14",
+      "src": "/media/placeholders/placeholder-portrait-01.svg",
+      "alt": "Ảnh đời thường minh họa tạm thời 14",
+      "width": 1200,
+      "height": 1500,
+      "aspectRatio": "4 / 5",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-15",
+      "src": null,
+      "alt": "Ảnh biểu tượng minh họa cho giai đoạn khó khăn 15",
+      "width": 1500,
+      "height": 1000,
+      "aspectRatio": "3 / 2",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-16",
+      "src": "/media/placeholders/placeholder-hero.svg",
+      "alt": "Ảnh kỷ niệm một năm minh họa tạm thời 16",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": "16 / 9",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-17",
+      "src": "/media/placeholders/placeholder-square-01.svg",
+      "alt": "Ảnh chi tiết một năm minh họa tạm thời 17",
+      "width": 1200,
+      "height": 1200,
+      "aspectRatio": "1 / 1",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-18",
+      "src": "/media/placeholders/placeholder-hero.svg",
+      "alt": "Ảnh điểm nhấn năm thứ hai minh họa tạm thời 18",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": "16 / 9",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-19",
+      "src": "/media/placeholders/placeholder-portrait-01.svg",
+      "alt": "Ảnh năm thứ hai minh họa tạm thời 19",
+      "width": 1200,
+      "height": 1500,
+      "aspectRatio": "4 / 5",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-20",
+      "src": "/media/placeholders/placeholder-landscape-01.svg",
+      "alt": "Ảnh năm thứ hai minh họa tạm thời 20",
+      "width": 1500,
+      "height": 1000,
+      "aspectRatio": "3 / 2",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-21",
+      "src": "/media/placeholders/placeholder-square-01.svg",
+      "alt": "Ảnh khoảnh khắc quen thuộc minh họa tạm thời 21",
+      "width": 1200,
+      "height": 1200,
+      "aspectRatio": "1 / 1",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-22",
+      "src": "/media/placeholders/placeholder-portrait-01.svg",
+      "alt": "Ảnh khoảnh khắc quen thuộc minh họa tạm thời 22",
+      "width": 1200,
+      "height": 1500,
+      "aspectRatio": "4 / 5",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-23",
+      "src": "/media/placeholders/placeholder-hero.svg",
+      "alt": "Ảnh hiện tại minh họa tạm thời 23",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": "16 / 9",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-24",
+      "src": "/media/placeholders/placeholder-portrait-01.svg",
+      "alt": "Ảnh hai năm minh họa tạm thời 24",
+      "width": 1200,
+      "height": 1500,
+      "aspectRatio": "4 / 5",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
+      "id": "media-25",
+      "src": "/media/placeholders/placeholder-landscape-01.svg",
+      "alt": "Ảnh tương lai minh họa tạm thời 25",
+      "width": 1500,
+      "height": 1000,
+      "aspectRatio": "3 / 2",
+      "date": "Ngày đang cập nhật",
+      "location": null,
+      "blurDataURL": null
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title description">
+  <title id="title">Placeholder portrait</title>
+  <desc id="description">Khung ảnh dọc trừu tượng màu pastel dùng để kiểm tra bố cục.</desc>
+  <defs>
+    <linearGradient id="portrait" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF9F6"/>
+      <stop offset=".48" stop-color="#F6C9D8"/>
+      <stop offset="1" stop-color="#DCCAF3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#portrait)"/>
+  <ellipse cx="600" cy="500" rx="290" ry="350" fill="#fff" opacity=".42"/>
+  <path d="M220 1260c140-310 620-310 760 0" fill="#D8ECFA" opacity=".65"/>
+  <g fill="#40343F" text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="600" y="730" font-size="46" font-weight="700">PORTRAIT</text>
+    <text x="600" y="790" font-size="28" opacity=".68">4:5 · ảnh đang cập nhật</text>
+  </g>
+</svg>

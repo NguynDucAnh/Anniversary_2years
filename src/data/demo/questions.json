@@ -1,0 +1,55 @@
+{
+  "questions": [
+    {
+      "id": "question-01",
+      "memoryId": "memory-04",
+      "prompt": "Câu hỏi minh họa 01: Em còn nhớ chi tiết nào của ngày hôm đó không?",
+      "choices": [
+        {
+          "id": "choice-a",
+          "label": "Một chi tiết đang cập nhật",
+          "response": "Phản hồi ấm áp sẽ được bổ sung sau."
+        },
+        {
+          "id": "choice-b",
+          "label": "Một lựa chọn khác",
+          "response": "Không sao, điều quan trọng là câu chuyện của chúng mình."
+        }
+      ]
+    },
+    {
+      "id": "question-02",
+      "memoryId": "memory-07",
+      "prompt": "Câu hỏi minh họa 02: Khoảnh khắc bình thường nào đáng nhớ nhất?",
+      "choices": [
+        {
+          "id": "choice-a",
+          "label": "Khoảnh khắc đang cập nhật",
+          "response": "Phản hồi vui sẽ được bổ sung sau."
+        },
+        {
+          "id": "choice-b",
+          "label": "Tất cả những ngày bình thường",
+          "response": "Một lựa chọn rất hợp với chương này."
+        }
+      ]
+    },
+    {
+      "id": "question-03",
+      "memoryId": "memory-11",
+      "prompt": "Câu hỏi minh họa 03: Điều nhỏ bé nào làm em mỉm cười?",
+      "choices": [
+        {
+          "id": "choice-a",
+          "label": "Câu trả lời đang cập nhật",
+          "response": "Phản hồi sẽ được cá nhân hóa sau."
+        },
+        {
+          "id": "choice-b",
+          "label": "Bí mật của hai người",
+          "response": "Chi tiết này sẽ chỉ xuất hiện khi nội dung thật được duyệt."
+        }
+      ]
+    }
+  ]
+}

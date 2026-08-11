@@ -1,0 +1,17 @@
+{
+  "title": "Songs that remind me of us",
+  "description": "Nhạc nền cho câu chuyện của chúng mình.",
+  "backgroundTrack": {
+    "src": "/media/audio/background-music.mp3",
+    "title": "Background music",
+    "artist": "Licensed track"
+  },
+  "tracks": [
+    {
+      "id": "track-01",
+      "title": "Bài hát minh họa 01",
+      "artist": "Nghệ sĩ đang cập nhật",
+      "href": null
+    }
+  ]
+}
