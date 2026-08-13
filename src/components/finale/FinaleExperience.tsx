@@ -46,10 +46,6 @@ export function FinaleExperience({
           >
             {content.video.title}
           </h2>
-          <p>
-            Nhạc nền sẽ tự tạm dừng khi video bắt đầu và tiếp tục khi video kết
-            thúc.
-          </p>
         </div>
 
         <FinalVideo video={content.video} />
@@ -190,6 +186,11 @@ function FinalVideo({ video }: { video: FinaleContent["video"] }) {
       {hasVideo && video.src ? (
         <video
           className={styles.video}
+          style={
+            video.poster.src
+              ? { backgroundImage: `url("${video.poster.src}")` }
+              : undefined
+          }
           controls
           playsInline
           preload="metadata"

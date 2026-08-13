@@ -48,7 +48,7 @@ Motion must never delay readable content. No parallax is permitted. Global reduc
 
 Use `primary` once for the main next-chapter action, `secondary` for ordinary alternatives, and `ghost` for low-emphasis actions such as closing a modal. Buttons and links keep a minimum 48-pixel-equivalent height and a visible global focus ring.
 
-### SectionHeading and ChapterHeading
+### ChapterHeading
 
 They establish semantic hierarchy and controlled line length. A page must not skip heading levels solely for visual sizing.
 
@@ -64,9 +64,9 @@ Receives a typed media record, reserves its declared aspect ratio, uses responsi
 
 Purely decorative and hidden from assistive technology. It must not communicate state or replace a text label.
 
-### Modal
+### Gallery lightbox
 
-Uses the native `dialog` element with a programmatic label, visible close action, Escape handling, and backdrop dismissal. Phase 5 will build the lightbox on this foundation and verify focus behavior with real navigation controls.
+The gallery owns its focused lightbox implementation, including a programmatic label, visible close action, Escape handling, previous/next controls, and focus restoration.
 
 ### ProgressMarker
 
@@ -77,8 +77,8 @@ Communicates current progress with `aria-current="step"`. When interactive it is
 - Timeline and gallery share stable media IDs.
 - Components never import files from `src/data/demo` directly.
 - `src/lib/content.ts` is the only selected-data entry point.
-- Demo values must remain visibly temporary and must not resemble real personal history.
-- Real media replacement follows `docs/media-replacement-plan.md`.
+- Archived demo values remain isolated in `src/data/demo/` and are never imported by production pages.
+- Historical media replacement decisions are archived in `docs/archive/media-replacement-plan.md`; current maintenance follows `docs/content-import-guide.md`.
 
 ## Accessibility baseline
 

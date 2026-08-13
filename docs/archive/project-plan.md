@@ -75,7 +75,7 @@ All four routes render placeholders; fonts, metadata, tokens, lint, typecheck, a
 ### Phase 8 — Complete demo QA
 
 - Full route, responsive, keyboard, reduced-motion, media-fallback, audio-fallback, and missing-video validation.
-- `docs/qa-report-demo.md`
+- `docs/archive/qa-report-demo.md`
 - Lint, typecheck, tests, `npm ci`, and production build.
 
 ### Phase 9 — Content handoff

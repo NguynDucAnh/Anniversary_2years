@@ -96,7 +96,6 @@ public/media/images/       Optimized timeline and gallery images
 public/media/audio/        Licensed background audio
 public/media/posters/      Optimized video poster
 public/media/video/        Final browser-playable video
-public/media/decorations/  Local decorative assets
 ```
 
 Conventions:
@@ -109,40 +108,28 @@ Conventions:
 - Keep each GitHub file below 100 MB. Re-encode or move larger videos to a configurable media service.
 - Preserve media IDs when replacing a file already referenced by the timeline.
 
-## GitHub setup
+## GitHub repository
 
-The prepared repository is:
+The configured remote repository is:
 
 `https://github.com/NguynDucAnh/Anniversary_2years`
 
-The local repository is initialized on `main`, but Phase 12 does not stage, commit, add a remote, or push automatically. After reviewing `git status` and confirming that all personal media may be public, run:
+The local `main` branch tracks `origin/main`. Before every push, review `git status`, the complete diff, repository visibility, and whether every personal media file may be published. Use normal non-force Git workflows; never rewrite shared history to perform routine updates.
 
-```bash
-git add .
-git status --short
-git commit -m "Initial anniversary website"
-git remote add origin https://github.com/NguynDucAnh/Anniversary_2years.git
-git push -u origin main
-```
-
-The remote was verified empty during Phase 12. Do not use force-push if that state changes before the first push.
+The storage and privacy audit is documented in `docs/media-storage-audit.md`.
 
 ## Vercel setup
 
 No `vercel.json` override is required. Vercel can detect the Next.js project and use the existing package scripts.
 
-1. Sign in to Vercel with the GitHub account that can access the repository.
-2. Select **Add New → Project**.
-3. Import `NguynDucAnh/Anniversary_2years`.
-4. Confirm these settings:
-   - Framework Preset: `Next.js`
-   - Root Directory: repository root
-   - Install Command: `npm install` or Vercel default
-   - Build Command: `npm run build`
-   - Output Directory: leave on the Next.js default
-5. Add `NEXT_PUBLIC_NOINDEX=true` to Preview and Production before the first deployment.
-6. Review repository visibility, deployment access, and the final media list.
-7. Select **Deploy** only after explicit approval.
+The project is already connected to Vercel through GitHub. For future deployments, keep these settings:
+
+1. Framework Preset: `Next.js`.
+2. Root Directory: repository root.
+3. Install Command: `npm install` or Vercel default.
+4. Build Command: `npm run build`; leave Output Directory on the Next.js default.
+5. Keep `NEXT_PUBLIC_NOINDEX=true` in Preview and Production unless indexing is explicitly approved.
+6. Review repository visibility, deployment access, and the final media list before deploying a new revision.
 
 Git-based deployments create a preview for branch/PR changes and update production from the configured production branch, normally `main`.
 

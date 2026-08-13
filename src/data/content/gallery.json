@@ -47,8 +47,19 @@
       "blurDataURL": null
     },
     {
+      "id": "media-15",
+      "src": "/media/images/2024-08-27-birthday-first-together-01.webp",
+      "alt": "Ảnh ghép những khoảnh khắc trong sinh nhật đầu tiên của Cá có Hói.",
+      "width": 1013,
+      "height": 1800,
+      "aspectRatio": "1013 / 1800",
+      "date": "27/08/2024",
+      "location": null,
+      "blurDataURL": null
+    },
+    {
       "id": "media-05",
-      "src": "/media/images/2025-01-birthday-first-together-01.webp",
+      "src": "/media/images/2025-01-15-birthday-first-together-01.webp",
       "alt": "Hai khung hình Cá và Hói trong bữa tiệc sinh nhật gần biển.",
       "width": 1013,
       "height": 1800,
@@ -103,7 +114,7 @@
     },
     {
       "id": "media-10",
-      "src": "/media/images/2025-05-surprise-gift-01.webp",
+      "src": "/media/images/2025-05-29-surprise-gift-01.webp",
       "alt": "Những hộp quà bất ngờ được đặt trong phòng.",
       "width": 1350,
       "height": 1800,
@@ -114,7 +125,7 @@
     },
     {
       "id": "media-11",
-      "src": "/media/images/2025-06-to-08-one-year-01.webp",
+      "src": "/media/images/2025-06-19-one-year-01.webp",
       "alt": "Cá và Hói chụp ảnh cùng nhau trong một buổi đi chơi.",
       "width": 1800,
       "height": 1350,
@@ -125,7 +136,7 @@
     },
     {
       "id": "media-12",
-      "src": "/media/images/2025-06-to-08-one-year-02.webp",
+      "src": "/media/images/2025-08-01-one-year-02.webp",
       "alt": "Khoảnh khắc mở món quà nhỏ dành cho Cá.",
       "width": 830,
       "height": 1800,
@@ -136,7 +147,7 @@
     },
     {
       "id": "media-13",
-      "src": "/media/images/2025-06-to-08-one-year-03.webp",
+      "src": "/media/images/2025-08-18-one-year-03.webp",
       "alt": "Cá ngồi bên bó hoa và món quà kỷ niệm một năm.",
       "width": 1350,
       "height": 1800,
@@ -154,17 +165,6 @@
       "aspectRatio": "1013 / 1800",
       "date": "20/08/2025",
       "location": "Đà Lạt",
-      "blurDataURL": null
-    },
-    {
-      "id": "media-15",
-      "src": "/media/images/2025-08-27-birthday-first-together-01.webp",
-      "alt": "Ảnh ghép những khoảnh khắc trong sinh nhật đầu tiên của Cá có Hói.",
-      "width": 1013,
-      "height": 1800,
-      "aspectRatio": "1013 / 1800",
-      "date": "27/08/2025",
-      "location": null,
       "blurDataURL": null
     },
     {
@@ -224,7 +224,7 @@
     },
     {
       "id": "media-21",
-      "src": "/media/images/2026-01-birthday-second-together-01.webp",
+      "src": "/media/images/2026-01-15-birthday-second-together-01.webp",
       "alt": "Cá và Hói bên bàn ăn trong sinh nhật thứ hai cùng nhau.",
       "width": 1350,
       "height": 1800,
@@ -235,7 +235,7 @@
     },
     {
       "id": "media-22",
-      "src": "/media/images/2026-02-03-small-dates-01.webp",
+      "src": "/media/images/2026-02-10-small-dates-01.webp",
       "alt": "Bốn khung ảnh photobooth của Cá và Hói trong một buổi hẹn nhỏ.",
       "width": 1200,
       "height": 1800,
@@ -246,7 +246,7 @@
     },
     {
       "id": "media-23",
-      "src": "/media/images/2026-02-03-small-dates-02.webp",
+      "src": "/media/images/2026-03-18-small-dates-02.webp",
       "alt": "Cá cầm bó hoa trong buổi hẹn tháng Ba.",
       "width": 1350,
       "height": 1800,
@@ -257,7 +257,7 @@
     },
     {
       "id": "media-24",
-      "src": "/media/images/2026-05-06-year-two-journeys-01.webp",
+      "src": "/media/images/2026-05-05-year-two-journeys-01.webp",
       "alt": "Cá và Hói chụp ảnh cùng nhau trên chuyến xe buýt vào Bến Thành.",
       "width": 1350,
       "height": 1800,
@@ -268,7 +268,7 @@
     },
     {
       "id": "media-25",
-      "src": "/media/images/2026-05-06-year-two-journeys-02.webp",
+      "src": "/media/images/2026-06-21-year-two-journeys-02.webp",
       "alt": "Cá ngắm biển trong chuyến đi Phan Thiết.",
       "width": 1350,
       "height": 1800,

@@ -1,0 +1,11 @@
+docs/
+tests/
+src/data/demo/
+public/media/placeholders/
+public/file.svg
+public/globe.svg
+public/next.svg
+public/vercel.svg
+public/window.svg
+AGENTS.md
+CLAUDE.md

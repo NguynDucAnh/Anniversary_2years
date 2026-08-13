@@ -250,7 +250,7 @@ function MemoryTimelineItem({
       )}
     >
       <ScrollReveal className={styles.mediaReveal}>
-        <MemoryMediaLayout media={media} memoryId={memory.id} />
+        <MemoryMediaLayout media={media} />
       </ScrollReveal>
 
       <TimelineNode index={index} />
@@ -296,13 +296,7 @@ function MemoryCopy({ memory, index }: { memory: Memory; index: number }) {
   );
 }
 
-function MemoryMediaLayout({
-  media,
-  memoryId,
-}: {
-  media: MediaRecord[];
-  memoryId: string;
-}) {
+function MemoryMediaLayout({ media }: { media: MediaRecord[] }) {
   const layoutClass =
     media.length >= 3
       ? styles.mediaThree
@@ -312,14 +306,13 @@ function MemoryMediaLayout({
 
   return (
     <div className={classNames(styles.mediaLayout, layoutClass)}>
-      {media.slice(0, 3).map((item, index) => (
+      {media.slice(0, 3).map((item) => (
         <PhotoFrame
           key={item.id}
           media={item}
           sizes="(max-width: 900px) 82vw, 38vw"
           className={styles.photoFrame}
           imageClassName={styles.photoAsset}
-          caption={`${memoryId.replace("memory-", "Kỷ niệm ")} · ảnh ${index + 1}`}
         />
       ))}
     </div>

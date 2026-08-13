@@ -126,63 +126,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-.audioNote {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-  max-width: 31rem;
-  margin-top: 1.65rem;
-  padding: 0.85rem 1rem;
-  border: 1px solid rgb(64 52 63 / 8%);
-  border-radius: var(--radius-md);
-  background: rgb(255 255 255 / 58%);
-  box-shadow: 0 0.75rem 2rem rgb(64 52 63 / 4%);
-  backdrop-filter: blur(0.65rem);
-}
-
-.audioNote > span:last-child {
-  display: grid;
-  gap: 0.18rem;
-}
-
-.audioNote strong {
-  font-size: 0.78rem;
-  font-weight: 700;
-}
-
-.audioNote small {
-  color: var(--color-text-secondary);
-  font-size: 0.7rem;
-  line-height: 1.45;
-}
-
-.audioIcon {
-  display: flex;
-  flex: 0 0 auto;
-  align-items: center;
-  justify-content: center;
-  gap: 0.17rem;
-  width: 2.45rem;
-  height: 2.45rem;
-  border-radius: 50%;
-  background: var(--color-primary-pink);
-}
-
-.audioIcon span {
-  width: 0.14rem;
-  border-radius: 999px;
-  background: var(--color-text-primary);
-}
-
-.audioIcon span:nth-child(1),
-.audioIcon span:nth-child(3) {
-  height: 0.55rem;
-}
-
-.audioIcon span:nth-child(2) {
-  height: 0.95rem;
-}
-
 .actions {
   display: flex;
   align-items: center;
@@ -206,14 +149,6 @@
 
 .startButton:hover span:last-child {
   transform: translate(0.12rem, -0.12rem);
-}
-
-.recommendation {
-  max-width: 12rem;
-  margin: 0;
-  color: var(--color-text-secondary);
-  font-size: 0.67rem;
-  line-height: 1.55;
 }
 
 .visual {
@@ -578,10 +513,6 @@
     font-size: clamp(1.75rem, 9vw, 2.5rem);
   }
 
-  .audioNote {
-    align-items: flex-start;
-  }
-
   .actions {
     align-items: stretch;
     flex-direction: column;
@@ -590,11 +521,6 @@
 
   .startButton {
     width: 100%;
-  }
-
-  .recommendation {
-    max-width: 28rem;
-    padding-inline: 0.15rem;
   }
 
   .visual {
@@ -641,10 +567,6 @@
 
   .subtitle {
     margin-top: 1.25rem;
-  }
-
-  .audioNote {
-    margin-top: 1.1rem;
   }
 
   .actions {

@@ -12,10 +12,10 @@
   "video": {
     "title": "Video tổng kết",
     "showTitle": false,
-    "src": "/media/video/final-video.mp4",
+    "src": "/media/video/final-recap.mp4",
     "poster": {
       "id": "video-poster",
-      "src": "/media/posters/final-video-poster.webp",
+      "src": "/media/posters/final-recap-poster.webp",
       "alt": "Khung hình tổng hợp những kỷ niệm của Cá và Hói.",
       "width": 1920,
       "height": 1080,

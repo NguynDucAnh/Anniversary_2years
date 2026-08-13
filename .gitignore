@@ -40,3 +40,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local caches and logs
+/.cache/
+/.turbo/
+*.log
+
+# private source media and records (keep deployable derivatives in public/media)
+/originals/
+/raw-media/
+/private-media/
+/docs/private/

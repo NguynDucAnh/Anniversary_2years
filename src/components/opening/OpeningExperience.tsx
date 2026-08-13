@@ -21,7 +21,7 @@ export function OpeningExperience({
   relationshipDisplayDate,
 }: OpeningExperienceProps) {
   const router = useRouter();
-  const { hasTrack, status, play } = useMusic();
+  const { play } = useMusic();
   const [isLeaving, setIsLeaving] = useState(false);
   const navigationTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const names = site.couple.map((person) => person.displayName).join(" & ");
@@ -48,8 +48,6 @@ export function OpeningExperience({
     navigationTimer.current = setTimeout(() => router.push("/story"), delay);
   }
 
-  const audioStatus = getAudioStatus(status, hasTrack);
-
   return (
     <main className={styles.page}>
       <AmbientDecorations />
@@ -75,24 +73,11 @@ export function OpeningExperience({
               </p>
             ) : null}
 
-            <div className={styles.audioNote} aria-live="polite">
-              <span className={styles.audioIcon} aria-hidden="true">
-                <span />
-                <span />
-                <span />
-              </span>
-              <span>
-                <strong>{audioStatus.title}</strong>
-                <small>{audioStatus.description}</small>
-              </span>
-            </div>
-
             <div className={styles.actions}>
               <ButtonLink
                 href="/story"
                 onClick={openStory}
                 aria-disabled={isLeaving}
-                aria-describedby="opening-audio-note"
                 className={styles.startButton}
               >
                 <span>
@@ -102,9 +87,6 @@ export function OpeningExperience({
                 </span>
                 <span aria-hidden="true">↗</span>
               </ButtonLink>
-              <p id="opening-audio-note" className={styles.recommendation}>
-                {site.audioRecommendation}
-              </p>
             </div>
           </section>
 
@@ -160,32 +142,4 @@ function AmbientDecorations() {
       <span className={styles.starTwo}>❀</span>
     </div>
   );
-}
-
-function getAudioStatus(status: string, hasTrack: boolean) {
-  if (!hasTrack || status === "unavailable") {
-    return {
-      title: "Nhạc nền hiện không khả dụng",
-      description: "Bạn vẫn có thể mở câu chuyện mà không cần âm thanh.",
-    };
-  }
-
-  if (status === "blocked") {
-    return {
-      title: "Trình duyệt chưa phát được nhạc",
-      description: "Bạn vẫn có thể tiếp tục và bật lại ở điều khiển âm thanh sau.",
-    };
-  }
-
-  if (status === "playing") {
-    return {
-      title: "Âm thanh đang phát",
-      description: "Nhạc nền sẽ theo bạn qua các chương.",
-    };
-  }
-
-  return {
-    title: "Bật âm thanh khi bắt đầu",
-    description: "Nhạc chỉ phát sau khi bạn chủ động mở câu chuyện.",
-  };
 }

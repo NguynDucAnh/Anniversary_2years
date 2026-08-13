@@ -15,7 +15,6 @@ export type SiteContent = {
   title: string;
   englishTitle: string;
   subtitle: string;
-  audioRecommendation: string;
   relationshipStartDate: string | null;
   openingMediaId: string | null;
   couple: CoupleMember[];

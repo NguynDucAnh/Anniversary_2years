@@ -1,45 +1,36 @@
 # Content Import Guide
 
-## Status and authorization gate
+## Status
 
-This document prepares the approved-content handoff. It does not authorize adding personal content to the project.
+The approved real dataset is active. This document now describes how to maintain it without hardcoding personal content in React components.
 
-Do not begin the import until the owner explicitly says:
-
-```text
-Bắt đầu tích hợp dữ liệu thật.
-```
-
-Phase 10 should replace content through the JSON content layer and shared media folders. Personal names, dates, stories, locations, questions, track details, letter copy, and video URLs must not be hardcoded in React components.
+Any new personal content or media still requires owner approval before it is added. Keep names, dates, stories, locations, questions, track details, letter copy, and media paths in the JSON content layer and shared media folders.
 
 ## Current content boundary
 
-The UI currently reads the six demo files below through `src/lib/content.ts`:
+The UI reads the six production files below through `src/lib/content.ts`:
 
 | Content | Current source | Runtime type |
 | --- | --- | --- |
-| Site identity and route copy | `src/data/demo/site.json` | `SiteContent` |
-| Timeline chapters and memories | `src/data/demo/memories.json` | `MemoryContent` |
-| Gallery and shared media records | `src/data/demo/gallery.json` | `GalleryContent` |
-| Interactive questions | `src/data/demo/questions.json` | `QuestionContent` |
-| Music and playlist | `src/data/demo/playlist.json` | `PlaylistContent` |
-| Letter and final video | `src/data/demo/finale.json` | `FinaleContent` |
+| Site identity and route copy | `src/data/content/site.json` | `SiteContent` |
+| Timeline chapters and memories | `src/data/content/memories.json` | `MemoryContent` |
+| Gallery and shared media records | `src/data/content/gallery.json` | `GalleryContent` |
+| Interactive questions | `src/data/content/questions.json` | `QuestionContent` |
+| Music and playlist | `src/data/content/playlist.json` | `PlaylistContent` |
+| Letter and final video | `src/data/content/finale.json` | `FinaleContent` |
 
 Media records are shared by the timeline, gallery, lightbox, and final-video poster. Keep this single-source relationship intact.
 
-### Recommended Phase 10 dataset switch
+### Archived demo dataset
 
-The current `src/lib/content.ts` validator and `tests/demo-content.test.mjs` intentionally enforce demo-only conditions: exactly 12 memories, exactly 25 media records, exactly three questions, one missing image, and a missing final video.
+`src/data/demo/` is retained only as historical reference and is excluded from Vercel upload. Production code must not import it.
 
-After authorization, use this controlled migration:
+The active validator and `tests/content.test.mjs` enforce the real-content constraints:
 
-1. Create `src/data/content/` with the same six JSON filenames and schemas.
-2. Import only that directory from `src/lib/content.ts`; components should continue importing from the content layer.
-3. Set `site.json` field `demo` to `false` only after replacing the demo-only validator with general content validation.
-4. Update the automated content tests to require 10–15 memories, 25 valid image sources, three to five questions, valid cross-references, and the approved video state.
-5. Keep the existing demo directory as a local reference until the real dataset passes QA; do not expose or deploy unapproved material.
-
-Do not perform this migration during Phase 9.
+1. `site.demo` remains `false`.
+2. Timeline contains 10–15 memories.
+3. All 25 media sources exist and cross-references resolve.
+4. Questions, global audio, finale media and reduced-motion fallbacks remain valid.
 
 ## Before importing anything
 
@@ -151,7 +142,7 @@ For every record:
 
 No production media record should retain `src: null` or a `/media/placeholders/` path. Every `coverImage` and `images` reference in `memories.json` must resolve to one of these 25 records.
 
-Local files are preferred. If an external image service is approved, use HTTPS and add only its exact host to `images.remotePatterns` in `next.config.ts` during Phase 10.
+Local files are preferred. If an external image service is approved later, use HTTPS and add only its exact host to `images.remotePatterns` in `next.config.ts` in the same reviewed change.
 
 ## 6. Filename conventions
 
@@ -261,17 +252,17 @@ Edit `finale.json`:
 - `video.poster`: a complete media record for the approved local poster.
 - `video.fallbackMessage`: useful Vietnamese copy for unavailable or failed playback.
 
-Store the optimized poster under `public/media/posters/`. Prefer an approved external video host instead of committing a large video file. The URL must point to a browser-playable media resource, not a private dashboard or share page that requires authentication.
+Store the optimized poster under `public/media/posters/`. The current optimized final video is local because it remains within the approved repository-size target. Re-evaluate external storage only if a future video is substantially larger than 25 MB or is replaced frequently. Any remote URL must point to a browser-playable media resource, not a private dashboard or share page that requires authentication.
 
-The current runtime reads `video.src` from `finale.json`; `NEXT_PUBLIC_FINAL_VIDEO_URL` in `.env.example` is not wired into the content layer. If environment-based video configuration is desired, implement that explicitly through `src/lib/content.ts` during Phase 10 and keep JSON as the fallback.
+The runtime reads `video.src` from `finale.json`. If environment-based video configuration is desired later, implement it explicitly through `src/lib/content.ts` and keep JSON as the fallback.
 
-The current schema has no caption-track field. If the video contains speech, prepare captions or a transcript and approve the small type/UI extension during Phase 10 rather than adding an unused JSON property.
+The current schema has no caption-track field. If a future video contains speech, prepare captions or a transcript and approve the small type/UI extension rather than adding an unused JSON property.
 
 Keep the existing behavior that pauses background music for video playback and resumes it afterward. Do not redesign the finale while importing content.
 
 ## 12. Verify no placeholders remain
 
-After the Phase 10 import, search the active production dataset, not the documentation or archived demo dataset:
+After every content update, search the active production dataset, not the documentation or archived demo dataset:
 
 ```powershell
 rg -n -i 'placeholder|đang cập nhật|sẽ được bổ sung|minh họa|Người A|Người B|Kỷ niệm [0-9]{2}|Câu hỏi minh họa|Bài hát minh họa' src/data/content
@@ -289,7 +280,7 @@ Also verify:
 - Browser metadata, route copy, image alt text, playlist credit, and the finale are internally consistent.
 - The four routes work at mobile and desktop widths with keyboard navigation.
 
-The demo tests must be updated before running the final checks; do not delete coverage for cross-references, media existence, audio architecture, final-video fallback, or reduced motion.
+Do not delete test coverage for cross-references, media existence, audio architecture, final-video fallback, or reduced motion.
 
 Run:
 
@@ -301,4 +292,3 @@ npm run build
 ```
 
 Complete `docs/content-completeness-checklist.md` and obtain the final privacy/content sign-off before any publication step.
-

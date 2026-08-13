@@ -3,7 +3,7 @@
 Ngày kiểm thử: 2026-08-11  
 Dự án: `our-two-years`  
 Phạm vi: bản production cục bộ, dữ liệu thật đã tích hợp trong Phase 10  
-Triển khai: chưa thực hiện
+Triển khai: website đã có deployment trên Vercel; bản cleanup đang chờ push tại thời điểm cập nhật báo cáo
 
 ## Kết luận
 
@@ -43,13 +43,19 @@ Không có lỗi chức năng nào trong Phase 11 cần sửa mã nguồn. Các 
 - CSS và logic đều có nhánh `prefers-reduced-motion: reduce`; automated test bảo vệ các nhánh này.
 - Capability đặt viewport của trình duyệt trong app đã chấp nhận lệnh nhưng vẫn trả viewport `1280 × 720`; Chrome ngoài không kết nối được. Vì vậy kiểm thử trực tiếp mới ở `375/390`, `768`, `1024` và `1440` không được đánh dấu đạt trong checklist Phase 11. Báo cáo Phase 8 trước đó đã xác nhận `390 × 844` trên cùng hệ thống layout, nhưng Phase 11 không dùng kết quả cũ để thay cho kiểm thử lại dữ liệu thật.
 
+### Cập nhật Phase J — 13/08/2026
+
+Khả năng viewport đã hoạt động đúng trong lần kiểm tra cleanup. Opening được kiểm tra trực tiếp ở `375 × 812`, `390 × 844`, `768 × 1024`, `1024 × 768` và `1440 × 900`. Cả năm kích thước đều trả đúng viewport yêu cầu, không tràn ngang, tên `Cá & Hói` nằm trọn trong khung, CTA hiển thị và không có ảnh vỡ. Ngày 13/08/2026, người dùng xác nhận đã duyệt thêm story, gallery và finale ở các nhóm viewport mục tiêu; checklist responsive được đánh dấu đạt.
+
+Người dùng cũng xác nhận đã hoàn tất lượt keyboard-only cho các câu hỏi timeline và lượt quan sát toàn bộ hành trình với reduced motion bật ở cấp hệ điều hành/trình duyệt. Hai hạng mục này được đánh dấu đạt ngày 13/08/2026.
+
+Các kiểm tra production khác sau cleanup cũng đạt: một audio instance xuyên route, double-click không tạo audio trùng, direct `/story` không autoplay, gallery đủ 25 ảnh, lightbox đóng bằng Escape, finale dùng đúng media đã rename, video pause/resume phối hợp đúng với nhạc và console không có warning/error.
+
 ## Các mục còn mở trước quyết định triển khai
 
-- Xác nhận trực tiếp opening, story, gallery và finale ở 375–390px, 768px, 1024px và 1440px khi công cụ viewport hoạt động.
-- Thực hiện một lượt keyboard-only thật cho các câu hỏi timeline.
-- Bật reduced-motion ở cấp hệ điều hành/trình duyệt và quan sát toàn bộ hành trình.
 - Kiểm tra fallback video hỏng/mất file bằng môi trường có network/media failure emulation.
-- Nhận privacy/content sign-off cuối trước bất kỳ quyết định triển khai nào.
+
+Privacy/content sign-off đã được người dùng xác nhận ngày 13/08/2026: GitHub repository đang public, website đã deploy trên Vercel, và người dùng đồng ý tiếp tục công khai media cũng như commit/push bản cleanup lên `main`.
 
 ## Lệnh xác thực
 

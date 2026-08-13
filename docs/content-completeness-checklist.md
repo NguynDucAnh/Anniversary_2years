@@ -31,7 +31,7 @@ The owner authorized Phase 10 with `Bắt đầu tích hợp dữ liệu thật.
 - [x] The relationship start date is a valid `YYYY-MM-DD` ISO date.
 - [x] The visible date is produced by `src/lib/date-format.ts`, not duplicated in a component.
 - [x] No day counter or countdown was introduced.
-- [ ] The opening names remain readable at the smallest supported viewport.
+- [x] The opening names remain readable at the smallest supported viewport.
 
 ## Timeline and stories
 
@@ -84,7 +84,7 @@ The owner authorized Phase 10 with `Bắt đầu tích hợp dữ liệu thật.
 - [x] Every question has two or three choices.
 - [x] Every choice has a unique local ID, final label, and warm response.
 - [x] No correct answer, points, scoring, tracking, or submission behavior was added.
-- [ ] Questions and responses were tested with keyboard interaction.
+- [x] Questions and responses were tested with keyboard interaction.
 
 ## Music and playlist
 
@@ -130,9 +130,9 @@ The owner authorized Phase 10 with `Bắt đầu tích hợp dữ liệu thật.
 - [x] `npm test` passes with real-content assertions.
 - [x] `npm run build` passes.
 - [x] `/`, `/story`, `/gallery`, and `/finale` load without console errors.
-- [ ] Mobile widths around 375–390 px have no overflow or unreadable names.
-- [ ] Tablet, laptop, and wide layouts preserve the intended editorial composition.
+- [x] Mobile widths around 375–390 px have no overflow or unreadable names across all four routes.
+- [x] Tablet, laptop, and wide layouts preserve the intended editorial composition across all four routes.
 - [x] Images load without stretching, broken resources, or excessive layout shift.
 - [ ] Timeline, questions, gallery lightbox, playlist, letter, and video work with keyboard navigation.
-- [ ] Reduced-motion mode removes or shortens decorative motion while preserving all content.
-- [ ] The final approved build received privacy and content sign-off before any deployment decision.
+- [x] Reduced-motion mode removes or shortens decorative motion while preserving all content.
+- [x] The owner confirmed the public GitHub/Vercel exposure and approved the final content scope on 13/08/2026.

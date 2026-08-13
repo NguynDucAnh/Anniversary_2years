@@ -283,13 +283,6 @@
   text-wrap: balance;
 }
 
-.videoIntro > p:last-child {
-  max-width: 42rem;
-  margin: 1.5rem auto 0;
-  color: rgb(255 255 255 / 62%);
-  line-height: 1.8;
-}
-
 .videoShell {
   width: min(100%, 74rem);
   margin: 0 auto;
@@ -309,7 +302,10 @@
   aspect-ratio: 16 / 9;
   border: 0.45rem solid rgb(255 255 255 / 90%);
   border-radius: var(--radius-lg);
-  background: black;
+  background-color: #141014;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
   box-shadow: 0 2rem 6rem rgb(0 0 0 / 34%);
   object-fit: contain;
   object-position: center;

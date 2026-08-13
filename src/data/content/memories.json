@@ -41,6 +41,19 @@
       "tone": "default"
     },
     {
+      "id": "memory-10",
+      "chapter": 1,
+      "date": "27/08/2024",
+      "title": "Sinh nhật đầu tiên của em có anh",
+      "shortDescription": "Sinh nhật đầu tiên của em có anh vẫn chưa phải một ngày thật trọn vẹn. Khi ấy, mọi thứ giữa hai đứa còn đôi chút lận đận và anh cũng chưa kịp chuẩn bị một món quà tử tế cho em. Anh vẫn nhớ điều đó, bởi anh biết em xứng đáng nhận được nhiều sự quan tâm hơn từ anh trong ngày đặc biệt của mình.",
+      "location": null,
+      "coverImage": "media-15",
+      "images": [],
+      "featured": false,
+      "questionId": null,
+      "tone": "default"
+    },
+    {
       "id": "memory-03",
       "chapter": 1,
       "date": "15/01/2025",
@@ -132,19 +145,6 @@
       "tone": "default"
     },
     {
-      "id": "memory-10",
-      "chapter": 2,
-      "date": "27/08/2025",
-      "title": "Sinh nhật đầu tiên của em có anh",
-      "shortDescription": "Sinh nhật đầu tiên của em có anh vẫn chưa phải một ngày thật trọn vẹn. Khi ấy, mọi thứ giữa hai đứa còn đôi chút lận đận và anh cũng chưa kịp chuẩn bị một món quà tử tế cho em. Anh vẫn nhớ điều đó, bởi anh biết em xứng đáng nhận được nhiều sự quan tâm hơn từ anh trong ngày đặc biệt của mình.",
-      "location": null,
-      "coverImage": "media-15",
-      "images": [],
-      "featured": false,
-      "questionId": null,
-      "tone": "default"
-    },
-    {
       "id": "memory-11",
       "chapter": 2,
       "date": "Cuối tháng 08/2025",
@@ -201,7 +201,7 @@
       "chapter": 2,
       "date": "Tháng 04–06/2026",
       "title": "Những hành trình trong năm thứ hai",
-      "shortDescription": "Những tháng tiếp theo lại có thêm nhiều chuyến đi và trải nghiệm mới. Đó là Đà Lạt lần thứ ba với thật nhiều mưa nhưng vẫn vui, chuyến xe buýt vào Bến Thành khiến em hơi say xe, một buổi kỷ niệm với món Hàn thật ngon, rồi chuyến Phan Thiết để hai đứa cùng nhau khám phá thêm nhiều món ăn. Mỗi hành trình một câu chuyện, nhưng điều anh thích nhất vẫn là người đồng hành luôn là em.",
+      "shortDescription": "Những tháng tiếp theo lại có thêm nhiều chuyến đi và trải nghiệm mới. Đó là một chuyến Đà Lạt khác với thật nhiều mưa nhưng vẫn vui, chuyến xe buýt vào Bến Thành khiến em hơi say xe, một buổi kỷ niệm với món Hàn thật ngon, rồi chuyến Phan Thiết để hai đứa cùng nhau khám phá thêm nhiều món ăn. Mỗi hành trình một câu chuyện, nhưng điều anh thích nhất vẫn là người đồng hành luôn là em.",
       "location": null,
       "coverImage": "media-24",
       "images": ["media-25"],
